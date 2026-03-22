@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items:  center;
+    margin: 0;
+    
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid sandybrown;
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin: 20px auto;
+}
+
+h1 {
+    color :black
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: rgb(182, 100, 33);
+    COLOR: white;
+    border: none;
+    border-raduis: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: pink
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #4Caf50;
+    border-radius: 5px;
+    background-color: #e8f5e9;
+}
+
+.summary-box {
+    background: #f1f8e9;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    display: block;
+    overflow-x: auto;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th {
+    background-color: rgb(169, 141, 27);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.clear-btn {
+    margin-top: 10px;
+    background: red;
+}
+
+.clear-btn:hover {
+    background: darkred;
+}
+
+#summary {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e3f2fd;
+    border-radius: 5px;
+}
+
+tr:hover{
+    background-color: #d0f0c0;
+}
+
+td button {
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 20px;
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}

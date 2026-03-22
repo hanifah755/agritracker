@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Produce Tracker</title>
+    <link rel="stylesheet" href="hyper.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="container">
+    <h1><i class="fas fa-leaf"></i>Farm Produce Tracker</h1>
+
+    <form id="form">
+    <input type="text" id="product" placeholder="Enter product name" required><br><br>
+    <input type="number" id="price" placeholder="Enter price" min="1" required><br><br>
+    <input type="number" id="quantity" placeholder="Enter quantity" min="1" required><br><br>
+
+    <button type="submit">
+    <i class="fas fa-plus"></i>Add Product
+    </button>
+    </form>
+
+    <button onclick="clearAll()" class="clear-btn">
+        <i  class="fas fa-trash"></i>Clear All</button>
+
+    <h3 id="message"></h3>
+
+    <table id="table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="summary"></div>
+    </div>
+
+    <div id="output"></div>
+
+    </div>
+
+    <footer>
+        <p>@ 2026 AgriTrack | Built with code</p>
+    </footer>
+
+
+
+
+<script src="moo.javascript"></script>
+
+    
+</body>
+</html>
